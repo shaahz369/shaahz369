@@ -6,56 +6,36 @@
 
 <p align="center"><i>i write code, break things, fix them.</i></p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/shaahz369?style=flat-square&labelColor=0a1628&color=00e5ff" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/shaahz369?style=flat-square&labelColor=0a1628&color=40e0d0&affiliations=OWNER&label=stars" alt="Stars" />
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=2" width="100%" alt="divider" />
 
 ## about
 
 - 💡 software engineer
 - cse @ cusat
-- built **avault**, a blockchain crime reporting system
-- always tinkering with something
+- mostly web, some ml, a little blockchain
+- usually in the middle of something
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=2" width="100%" alt="divider" />
 
 ## stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0a1628?style=for-the-badge&logo=python&logoColor=00e5ff" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-0a1628?style=for-the-badge&logo=javascript&logoColor=00e5ff" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-0a1628?style=for-the-badge&logo=typescript&logoColor=00e5ff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-0a1628?style=for-the-badge&logo=openjdk&logoColor=00e5ff" alt="Java" />
-  <img src="https://img.shields.io/badge/C++-0a1628?style=for-the-badge&logo=cplusplus&logoColor=00e5ff" alt="C++" />
-  <img src="https://img.shields.io/badge/PHP-0a1628?style=for-the-badge&logo=php&logoColor=00e5ff" alt="PHP" />
-</p>
+<p align="center"><sub>languages</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-<p>
-  <img src="https://img.shields.io/badge/React-0a1628?style=for-the-badge&logo=react&logoColor=40e0d0" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-0a1628?style=for-the-badge&logo=nextdotjs&logoColor=40e0d0" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind-0a1628?style=for-the-badge&logo=tailwindcss&logoColor=40e0d0" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Node.js-0a1628?style=for-the-badge&logo=nodedotjs&logoColor=40e0d0" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-0a1628?style=for-the-badge&logo=express&logoColor=40e0d0" alt="Express" />
-</p>
+<p align="center"><sub>frontend &amp; backend</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-0a1628?style=for-the-badge&logo=postgresql&logoColor=00e5ff" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-0a1628?style=for-the-badge&logo=mysql&logoColor=00e5ff" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-0a1628?style=for-the-badge&logo=mongodb&logoColor=00e5ff" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-0a1628?style=for-the-badge&logo=docker&logoColor=00e5ff" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-0a1628?style=for-the-badge&logo=git&logoColor=00e5ff" alt="Git" />
-</p>
+<p align="center"><sub>databases &amp; tools</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /></p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=2" width="100%" alt="divider" />
 
 ## projects
 
-| project | what it is |
-| :-- | :-- |
-| [**Avault-CRS**](https://github.com/shaahz369/Avault-CRS) | blockchain-based crime reporting system |
+<p align="center">
+  <a href="https://github.com/shaahz369/Avault-CRS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaahz369&repo=Avault-CRS&theme=transparent&bg_color=0a1628&title_color=00e5ff&text_color=c9e6ee&icon_color=40e0d0&border_color=0e2a47" alt="Avault-CRS" width="49%" /></a>
+  <!-- add more projects by copying the line above and changing repo=Avault-CRS to your repo name (also in the link) -->
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=2" width="100%" alt="divider" />
 
