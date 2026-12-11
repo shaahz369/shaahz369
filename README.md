@@ -32,11 +32,11 @@
 
 ## projects
 
-<p align="center">
-  <a href="https://github.com/shaahz369/Avault-CRS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaahz369&repo=Avault-CRS&theme=transparent&bg_color=0a1628&title_color=00e5ff&text_color=c9e6ee&icon_color=40e0d0&border_color=0e2a47" alt="Avault-CRS" width="49%" /></a>
-  <a href="https://github.com/shaahz369/exam-proctoring-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaahz369&repo=exam-proctoring-system&theme=transparent&bg_color=0a1628&title_color=00e5ff&text_color=c9e6ee&icon_color=40e0d0&border_color=0e2a47" alt="exam-proctoring-system" width="49%" /></a>
-  <a href="https://github.com/shaahz369/Aircraft_Damage_Detection_System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaahz369&repo=Aircraft_Damage_Detection_System&theme=transparent&bg_color=0a1628&title_color=00e5ff&text_color=c9e6ee&icon_color=40e0d0&border_color=0e2a47" alt="Aircraft_Damage_Detection_System" width="49%" /></a>
-</p>
+| project | what it is |
+| :-- | :-- |
+| [**Avault-CRS**](https://github.com/shaahz369/Avault-CRS) | blockchain-based crime reporting system |
+| [**exam-proctoring-system**](https://github.com/shaahz369/exam-proctoring-system) | system for proctoring online exams |
+| [**Aircraft_Damage_Detection_System**](https://github.com/shaahz369/Aircraft_Damage_Detection_System) | detects damage on aircraft |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=2" width="100%" alt="divider" />
 
