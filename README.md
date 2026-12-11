@@ -6,7 +6,7 @@
 
 <p align="center"><i>i write code, break things, fix them.</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00b8d4&height=2" width="100%" alt="divider" />
 
 ## about
 
@@ -14,7 +14,7 @@
 - cse @ cusat
 - ml, web, blockchain. whatever the idea needs.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00b8d4&height=2" width="100%" alt="divider" />
 
 ## stack
 
@@ -24,18 +24,16 @@
 <p align="center"><sub>machine learning &amp; ai</sub></p>
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" alt="Keras" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/pandas/e70488" alt="Pandas" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/opencv/5C3EE8" alt="OpenCV" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center"><sub>computer vision (YOLOv8, ResNet18, CNN-LSTM) · NLP · model deployment · rest apis</sub></p>
-
 <p align="center"><sub>frontend &amp; backend</sub></p>
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/flask/ffffff" alt="Flask" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/socketdotio/ffffff" alt="Socket.IO" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/webrtc/00e5ff" alt="WebRTC" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/nextdotjs/8b98a5" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/bootstrap/7952B3" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/express/8b98a5" alt="Express.js" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/flask/8b98a5" alt="Flask" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/socketdotio/8b98a5" alt="Socket.IO" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/webrtc/00e5ff" alt="WebRTC" width="48" height="48" style="margin: 4px;" /></p>
 
 <p align="center"><sub>databases</sub></p>
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mariadb/mariadb-original.svg" alt="MariaDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="MSSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/mariadb/4fa3b8" alt="MariaDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="MSSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
 <p align="center"><sub>tools &amp; platforms</sub></p>
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecolab/googlecolab-original.svg" alt="Google Colab" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="48" height="48" style="margin: 4px;" /></p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00b8d4&height=2" width="100%" alt="divider" />
 
 ## projects
 
@@ -45,7 +43,7 @@
 | [**exam-proctoring-system**](https://github.com/shaahz369/exam-proctoring-system) | system for proctoring online exams |
 | [**Aircraft_Damage_Detection_System**](https://github.com/shaahz369/Aircraft_Damage_Detection_System) | detects damage on aircraft |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00b8d4&height=2" width="100%" alt="divider" />
 
 ## activity
 
@@ -62,7 +60,7 @@
   <img width="90%" src="https://www.gitskins.com/api/section/heatmap?username=shaahz369&theme=github-dark&mode=dark" alt="Contribution Graph" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00b8d4&height=2" width="100%" alt="divider" />
 
 ## find me
 
@@ -71,4 +69,4 @@
   <a href="mailto:muhammedshahzad3291@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" style="margin: 0 8px;" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,0a1628,00e5ff,40e0d0&height=100&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0e7490&height=100&section=footer" width="100%" alt="footer" />
